@@ -43,7 +43,7 @@ class PreRegistrationBannerController extends Controller
             'status' => $request->status,
         ]);
 
-        return redirect()->route('pre.banner.list')->with('success', 'Pre-registration banner added successfully.');
+        return redirect()->route('prereg.banner.list')->with('success', 'Pre-registration banner added successfully.');
     }
 
     public function edit($id)
@@ -76,7 +76,7 @@ class PreRegistrationBannerController extends Controller
         $banner->status = $request->status;
         $banner->save();
 
-        return redirect()->route('pre.banner.list')->with('success', 'Pre-registration banner updated successfully.');
+        return redirect()->route('prereg.banner.list')->with('success', 'Pre-registration banner updated successfully.');
     }
 
     public function destroy($id)
